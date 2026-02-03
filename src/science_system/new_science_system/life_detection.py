@@ -94,3 +94,5 @@ else:
         print("Go Direct device not found/opened")
 
 godirect.quit()
+
+# test change
